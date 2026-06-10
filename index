@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Vendite</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+        .btn-analisi {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            background-color: #f2c811; /* Giallo tipico di Power BI */
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.2s, transform 0.1s;
+            cursor: pointer;
+        }
+        .btn-analisi:hover {
+            background-color: #dcb50f;
+            transform: translateY(-2px);
+        }
+        .btn-analisi:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://app.powerbi.com/Redirect?action=OpenReport&appId=67590226-b26e-469d-829c-2df580e3f619&reportObjectId=60ae1b03-6d1b-4c0c-905d-ffc92cecb369&ctid=ba941aaf-4ef6-4eae-8cee-441f432b943a&reportPage=ReportSection218e52dd3a234d899a27&pbi_source=appShareLink&portalSessionId=83261f62-63a4-48d3-af72-bac7a8c02b4d" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="btn-analisi">
+       Analisi Vendite
+    </a>
+
+</body>
+</html>
